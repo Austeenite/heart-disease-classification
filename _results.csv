@@ -1,4 +1,0 @@
-,accuracy,recall_no_disease,recall_disease,accuracy_std
-"Network, original preprocessing",1.0,1.0,1.0,0.0
-"Network, corrected",0.7765027322404372,0.7909090909090909,0.7595238095238095,0.0562117528349469
-"Logistic regression, corrected",0.8327868852459017,0.8808080808080808,0.7761904761904762,0.03560526436724217
